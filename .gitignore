@@ -1,0 +1,59 @@
+# =========================
+# Java / Maven
+# =========================
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# =========================
+# Spring Boot
+# =========================
+*.log
+
+# =========================
+# IDEs
+# =========================
+.idea/
+*.iml
+*.iws
+*.ipr
+
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated
+.springBeans
+.sts4-cache
+
+.vscode/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+
+# =========================
+# Node / React
+# =========================
+node_modules/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Environment / secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Other build files
+# =========================
+build/
+
+cat .gitignore
+
+# Local database configuration
+src/main/resources/application.properties
