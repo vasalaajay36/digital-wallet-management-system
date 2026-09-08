@@ -276,12 +276,35 @@ This project demonstrates practical experience with:
 - Transaction management
 - Git and GitHub workflow
 
-## 👨‍💻 Author
-
-**Ajay Vasala**
-
-GitHub: [@vasalaajay36](https://github.com/vasalaajay36)
 
 ---
 
 If you found this project useful, consider giving it a ⭐ on GitHub.
+
+---
+
+## 📸 Screenshots
+
+### Login & Signup
+
+![Login and Signup](screenshots/login-signup.png)
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Add Money
+
+![Add Money](screenshots/add-money.png)
+
+### Transaction History
+
+![Transaction History](screenshots/transaction-history.png)
+
+---
+
+## 👨‍💻 Author
+
+**Vasala Ajay**
+
+- GitHub: [@vasalaajay36](https://github.com/vasalaajay36)

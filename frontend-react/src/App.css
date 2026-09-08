@@ -424,6 +424,8 @@ button {
   margin: 0;
   font-size: 42px;
   letter-spacing: -1px;
+  color: #ffffff !important;
+  font-weight: 700;
 }
 
 .balance-subtitle {
