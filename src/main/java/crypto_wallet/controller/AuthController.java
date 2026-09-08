@@ -1,5 +1,7 @@
 package crypto_wallet.controller;
 
+import crypto_wallet.dto.LoginRequest;
+import crypto_wallet.dto.SignupRequest;
 import crypto_wallet.entity.User;
 import crypto_wallet.service.UserService;
 
@@ -21,7 +23,13 @@ public class AuthController {
 
     @PostMapping("/signup")
     public ResponseEntity<String> signup(
-            @Valid @RequestBody User user) {
+            @Valid @RequestBody SignupRequest request) {
+
+        User user = new User();
+
+        user.setUsername(request.getUsername());
+        user.setEmail(request.getEmail());
+        user.setPassword(request.getPassword());
 
         User newUser = userService.signup(user);
 
@@ -35,12 +43,12 @@ public class AuthController {
 
     @PostMapping("/login")
     public ResponseEntity<String> login(
-            @Valid @RequestBody User user) {
+            @Valid @RequestBody LoginRequest request) {
 
         User loggedInUser =
                 userService.login(
-                        user.getEmail(),
-                        user.getPassword()
+                        request.getEmail(),
+                        request.getPassword()
                 );
 
         if (loggedInUser != null) {
