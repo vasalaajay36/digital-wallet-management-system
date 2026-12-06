@@ -10,7 +10,7 @@ import java.math.BigDecimal;
 
 @RestController
 @RequestMapping("/wallet")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "${CORS_ALLOWED_ORIGINS:*}")
 public class WalletController {
 
     private final WalletService walletService;

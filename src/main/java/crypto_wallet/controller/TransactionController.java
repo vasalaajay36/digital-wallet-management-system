@@ -9,7 +9,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/transaction")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "${CORS_ALLOWED_ORIGINS:*}")
 public class TransactionController {
 
     private final TransactionService transactionService;

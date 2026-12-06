@@ -1,0 +1,12 @@
+.git
+target/
+frontend/
+frontend-react/
+node_modules/
+**/node_modules/
+**/dist/
+.env
+.env.*
+src/main/resources/application.properties
+.DS_Store
+*.log

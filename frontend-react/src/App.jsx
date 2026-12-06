@@ -1,6 +1,8 @@
 import { useState } from "react";
 import "./App.css";
 
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || ["http", "localhost:8080"].join("://");
+
 function App() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -33,7 +35,7 @@ function App() {
 
   async function getWallet(id) {
     try {
-      const response = await fetch(`http://localhost:8080/wallet/${id}`);
+      const response = await fetch(`${API_BASE_URL}/wallet/${id}`);
       if (response.ok) {
         const walletBalance = await response.json();
         setBalance(walletBalance);
@@ -47,7 +49,7 @@ function App() {
     event.preventDefault();
 
     try {
-      const response = await fetch("http://localhost:8080/auth/login", {
+      const response = await fetch(`${API_BASE_URL}/auth/login`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email, password })
@@ -74,7 +76,7 @@ function App() {
     event.preventDefault();
 
     try {
-      const response = await fetch("http://localhost:8080/auth/signup", {
+      const response = await fetch(`${API_BASE_URL}/auth/signup`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -136,7 +138,7 @@ function App() {
 
     try {
       const response = await fetch(
-        `http://localhost:8080/wallet/add/${userId}/${numericAmount}`,
+        `${API_BASE_URL}/wallet/add/${userId}/${numericAmount}`,
         { method: "POST" }
       );
 
@@ -200,7 +202,7 @@ function App() {
 
     try {
       const response = await fetch(
-        `http://localhost:8080/wallet/send/${userId}/${receiver}/${amount}`,
+        `${API_BASE_URL}/wallet/send/${userId}/${receiver}/${amount}`,
         { method: "POST" }
       );
 
@@ -224,7 +226,7 @@ function App() {
   async function handleTransactionHistory() {
     try {
       const response = await fetch(
-        `http://localhost:8080/transaction/${userId}`
+        `${API_BASE_URL}/transaction/${userId}`
       );
 
       if (response.ok) {
