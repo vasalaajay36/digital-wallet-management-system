@@ -706,6 +706,9 @@ function App() {
                     placeholder="Create a password"
                     required
                   />
+          <p className="password-hint">
+            Password must contain 8–100 characters.
+          </p>
                 </div>
 
                 <button className="submit-button" type="submit">
